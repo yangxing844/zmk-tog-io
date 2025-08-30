@@ -1,0 +1,4 @@
+description: press release toggle 
+compatible: "zmk,behavior-toggle-io"
+
+include: one_param.yaml

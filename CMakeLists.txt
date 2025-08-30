@@ -1,0 +1,5 @@
+target_sources_ifdef(CONFIG_ZMK_BEHAVIOR_TOGGLE_IO app PRIVATE src/behaviors/behavior_toggle_io.c)
+target_sources_ifdef(CONFIG_ZMK_BEHAVIOR_TOGGLE_IO app PRIVATE src/behaviors/behavior_on_io.c)
+target_sources_ifdef(CONFIG_ZMK_BEHAVIOR_TOGGLE_IO app PRIVATE src/behaviors/behavior_off_io.c)
+zephyr_include_directories(${APPLICATION_SOURCE_DIR}/include)
+zephyr_include_directories(${APPLICATION_SOURCE_DIR}/src/behaviors)

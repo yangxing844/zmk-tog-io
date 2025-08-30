@@ -1,0 +1,15 @@
+/*
+ * Copyright (c) 2020 The ZMK Contributors
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+/ {
+    behaviors {
+        tog_io: toggle_io {
+            compatible = "zmk,behavior-toggle-io";
+            #binding-cells = <1>;
+            display-name = "GPIO Toggle I/O";
+        };
+    };
+};

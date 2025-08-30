@@ -1,0 +1,4 @@
+description: press release off a gpio
+compatible: "zmk,behavior-off-io"
+
+include: one_param.yaml

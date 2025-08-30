@@ -1,0 +1,18 @@
+DT_COMPAT_ZMK_BEHAVIOR_TOGGLE_IO := zmk,behavior-toggle-io
+
+config ZMK_BEHAVIOR_TOGGLE_IO
+    bool
+    default $(dt_compat_enabled,$(DT_COMPAT_ZMK_BEHAVIOR_TOGGLE_IO))
+
+
+DT_COMPAT_ZMK_BEHAVIOR_ON_IO := zmk,behavior-on-io
+
+config ZMK_BEHAVIOR_ON_IO
+    bool
+    default $(dt_compat_enabled,$(DT_COMPAT_ZMK_BEHAVIOR_ON_IO))
+
+DT_COMPAT_ZMK_BEHAVIOR_OFF_IO := zmk,behavior-off-io
+
+config ZMK_BEHAVIOR_OFF_IO
+    bool
+    default $(dt_compat_enabled,$(DT_COMPAT_ZMK_BEHAVIOR_OFF_IO))
